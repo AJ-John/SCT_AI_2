@@ -52,6 +52,26 @@ Dataset attribution and licensing: SuperMax991's Spider dataset, distributed und
 - Training steps: 100
 - Training GPU: NVIDIA Tesla T4
 
+- ## Training Results
+
+The model was fine-tuned for 100 training steps using an NVIDIA Tesla T4 GPU.
+
+### Training and Validation Loss
+
+| Step | Training Loss | Validation Loss |
+|---:|---:|---:|
+| 25 | 0.602658 | 0.723607 |
+| 50 | 0.428114 | 0.512593 |
+| 75 | 0.323736 | 0.428964 |
+| 100 | 0.358740 | 0.404735 |
+
+The training and validation losses decreased overall during the pilot training run, indicating improvement in the model's performance on the training and evaluation data.
+
+### Loss Graph
+
+![SQLForge AI Training and Validation Loss](SQLForge_AI_Loss_Graph.png)
+
+
 ## Evaluation Results
 
 The following results were obtained using 20 held-out evaluation examples and exact SQL string matching.
