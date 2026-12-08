@@ -81,7 +81,7 @@ https://huggingface.co/AJ-John/SCT-AI-2
 
 ```text
 SCT_AI_2/
-├── SQLForge_AI_Training.ipynb
+├── SCT_AI_2.ipynb
 ├── README.md
 ├── SQLForge_AI_Loss_Graph.png
 ├── SQLForge_AI_Comparison.png
